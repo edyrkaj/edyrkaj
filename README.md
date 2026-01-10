@@ -41,17 +41,19 @@ also, I am one of the founders of [Gilded Finance](https://gilded.finance). Curr
 <!-- <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code> -->
 <!-- <code><img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code> -->
 
-📊&nbsp;**this week i spent my time on:**
+📊&nbsp;**this my knowledge level on different language areas:**
 
 <!--START_SECTION:waka-->
 
 ```text
-JavaScript   █████░░░░░░░░░░░░░░░░░░░░   06.00 %
-TypeScript   ████████░░░░░░░░░░░░░░░░░   13.00 %
-Go           █████████████████▒░░░░░░░   58.00 %
-Rust         ██░░░░░░░░░░░░░░░░░░░░░░░   05.00 %
-Vue3         █████▒░░░░░░░░░░░░░░░░░░░   09.00 %
-GCL          █████▒░░░░░░░░░░░░░░░░░░░   09.00 %
+JavaScript   ██████████████████████▒░░   90.00 %
+TypeScript   ████████████████████████░   99.00 %
+Go           ████████████████████░░░░░   80.00 %
+Python       ████████████████████░░░░░   80.00 %
+Rust         ██████████░░░░░░░░░░░░░░░   40.00 %
+Vue3         █████████████████████▒░░░   85.00 %
+React        ████████████████████░░░░░   80.00 %
+GCL          ███████████▒░░░░░░░░░░░░░   45.00 %
 ```
 
 <!--END_SECTION:waka-->
