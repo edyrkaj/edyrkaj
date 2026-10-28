@@ -18,7 +18,7 @@
 
 <br />
 Hi, I'm [Eledi Dyrkaj](https://e-soft.al/), a passionate senior full-stack web developer and also a freelance software engineer from Albania. My passion for software lies in dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
-also, I am one of the founders of [Gilded Finance](https://gilded.finance). Currently working for BitAlpha, Inc. [Bitwave](https://www.bitwave.io/) the number #1 Digital Asset Finance platform.
+also, I am one of the founders of [Gilded Finance](https://gilded.finance). Former Software Architect and Director of Development at BitAlpha, Inc. [Bitwave](https://www.bitwave.io/), the #1 Digital Asset Finance platform. Now focused on [Titra AI](https://titra.ai) and working remotely for the BIP GROUP Italia. 
 <br />
 <img align="right" alt="GIF" src="https://github.com/edyrkaj/edyrkaj/blob/main/coding.gif?raw=true" width="500" height="320" />
 
